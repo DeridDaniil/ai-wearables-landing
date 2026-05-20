@@ -6,8 +6,8 @@ portfolio / concept site: dark cinematic theme, clean responsive layout,
 calm animations.
 
 - **Author:** Derid Daniil
-- **Repository:** Coming soon
-- **Live demo:** Coming soon
+- **Repository:** https://github.com/DeridDaniil/ai-wearables-landing
+- **Live demo:** https://ai-wearables-landing.vercel.app/
 - **Version:** 1.0.0
 - **Contact:** contact@aiwearables.dev
 ---
